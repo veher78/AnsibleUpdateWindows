@@ -7,6 +7,8 @@
   tasks:
     - name: Install pending Windows updates
       ansible.windows.win_updates:
+        category_names:
+          - '*'
         state: installed
         reboot: yes
         reboot_timeout: 3600

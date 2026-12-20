@@ -6,11 +6,15 @@
     ansible_python_interpreter: ~/.local/pipx/venvs/pywinrm/bin/python  # Path to Python executable in pipx
   tasks:
     - name: Install pending Windows updates
-      win_updates:
-        category_names:
-          - SecurityUpdates
-          - CriticalUpdates
-          - UpdateRollups
-          - DefinitionUpdates
-          - ServicePacks
+      ansible.windows.win_updates:
+        state: installed
         reboot: yes
+        reboot_timeout: 3600
+#      win_updates:
+#        category_names:
+#          - SecurityUpdates
+#          - CriticalUpdates
+#          - UpdateRollups
+#          - DefinitionUpdates
+#          - ServicePacks
+#        reboot: yes

@@ -10,4 +10,7 @@
         category_names:
           - SecurityUpdates
           - CriticalUpdates
+          - UpdateRollups
+          - DefinitionUpdates
+          - ServicePacks
         reboot: yes
